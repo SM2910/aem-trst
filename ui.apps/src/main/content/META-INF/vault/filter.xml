@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/apps/truistproject/clientlibs"/>
+    <filter root="/apps/truistproject/components"/>
+    <filter root="/apps/truistproject/i18n"/>
+</workspaceFilter>

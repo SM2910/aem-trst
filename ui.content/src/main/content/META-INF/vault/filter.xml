@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/truistproject" mode="merge"/>
+    <filter root="/content/truistproject" mode="merge"/>
+    <filter root="/content/dam/truistproject" mode="merge">
+        <exclude pattern="/content/dam/truistproject(/.*)?"/>
+        <include pattern="/content/dam/truistproject/jcr:content(/.*)?"/>
+    </filter>
+    <filter root="/content/dam/truistproject/asset.jpg" mode="merge"/>
+    <filter root="/content/experience-fragments/truistproject" mode="merge"/>
+</workspaceFilter>
